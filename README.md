@@ -4,11 +4,15 @@
 
 This project examines the operational performance of a diagnostic centre using data analysis. It focuses on patient visits, laboratory test turnaround time, test charges and payment patterns.
 
-The aim is to understand what the data reveals about the centre's operations, identify areas that may require attention and provide practical recommendations to support better decision-making.
+The goal is to transform operational data into meaningful insights, identify areas requiring attention and provide practical recommendations to support better decision-making.
 
-## Project Objective
+## Project Objectives
 
-To analyse diagnostic centre operations, assess laboratory turnaround time, examine test charges and payment patterns, and identify opportunities for operational improvement.
+- Analyse patient visits and departmental activity.
+- Evaluate laboratory test turnaround time.
+- Examine test completion, pending and cancellation rates.
+- Analyse test charges and payment patterns.
+- Identify operational gaps and recommend improvements.
 
 ## Tools Used
 
@@ -27,7 +31,18 @@ The project uses a synthetic dataset containing four related tables:
 | Laboratory Tests | 2,000 |
 | Payments | 2,000 |
 
-**Data note:** The dataset is simulated for learning and portfolio demonstration. It does not contain real patient information or represent the actual operations of a diagnostic centre.
+**Data note:** The dataset is simulated for learning and portfolio demonstration. It contains no real patient information.
+
+## Key Performance Indicators (KPIs)
+
+- Total Patients: 1,000
+- Total Visits: 1,500
+- Total Laboratory Tests: 2,000
+- Total Recorded Test Charges: ₦22,000,000
+- Test Completion Rate: 92%
+- Pending Test Rate: 5%
+- Cancelled Test Rate: 3%
+- Average Turnaround Time: Approximately 12 hours
 
 ## Key Findings
 
@@ -37,6 +52,16 @@ The project uses a synthetic dataset containing four related tables:
 - Total recorded test charges amounted to ₦22 million.
 - Payment records showed 60% paid, 20% partially paid and 20% unpaid.
 - Each of the five departments recorded 300 visits.
+
+## Power BI Dashboard
+
+The interactive dashboard presents key operational performance indicators, patient activity, laboratory test performance, turnaround time and payment patterns.
+
+**Dashboard Screenshots**
+
+![Power BI Dashboard - Page 1](PowerBI_Screenshot_1.png)
+
+![Power BI Dashboard - Page 2](PowerBI_Screenshot_2.png)
 
 ## How I Think as an Analyst
 
@@ -48,17 +73,13 @@ I also observed that all five departments recorded exactly 300 visits. Since the
 
 These observations demonstrate the importance of understanding data limitations before making conclusions or recommendations.
 
-## From Findings to Next Action
+## Recommendations
 
-Based on my analysis, I identified the following areas that deserve further attention:
-
-- **Pending and cancelled tests:** Investigate why 5% of tests were pending and 3% were cancelled.
-- **Laboratory turnaround time:** Review the processes involved in KFT and FBC tests to understand their longer average turnaround times.
-- **Payment records:** Capture actual amounts paid and outstanding balances to monitor collections accurately.
-- **Department activity:** Compare department visit figures with real operational records before making staffing decisions.
-- **Performance monitoring:** Regularly review patient visits, test completion, turnaround time, cancellations and payment patterns.
-
-My overall recommendation is to strengthen operational record-keeping and establish regular performance monitoring to support better management decisions.
+- Investigate the reasons behind pending and cancelled laboratory tests.
+- Review processes associated with KFT and FBC to understand their longer turnaround times.
+- Improve payment records by capturing actual amounts paid and outstanding balances.
+- Validate departmental activity against real operational records.
+- Establish regular monitoring of patient visits, test completion, turnaround time and payment patterns.
 
 ## Project Limitations
 
@@ -67,6 +88,16 @@ My overall recommendation is to strengthen operational record-keeping and establ
 - Reasons for pending and cancelled tests were not provided.
 - Additional operational information would be required to investigate the causes of turnaround time differences.
 
+## Project Files
+
+- **SQL Scripts:** SQL queries used for data exploration and analysis.
+- **Excel KPI Report:** Summary of operational performance indicators.
+- **Power BI Dashboard:** Interactive dashboard file (.pbix).
+- **Dashboard Screenshots:** Visual representation of the dashboard.
+
 ## Project Outcome
 
 This project demonstrates how PostgreSQL, Microsoft Excel and Power BI can be used together to explore operational data, communicate findings and develop practical recommendations to support informed decision-making.
+
+It also highlights the importance of data quality, critical thinking and responsible interpretation of analytical results.
+
