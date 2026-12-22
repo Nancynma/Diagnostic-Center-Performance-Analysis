@@ -60,12 +60,15 @@ The interactive dashboard presents key operational performance indicators, patie
 **Dashboard Screenshots**
 
 ### Dashboard Page 1
+## Power BI Dashboard
 
-![Power BI Dashboard Page 1](screenshot(29).png)
+### Dashboard Page 1
+
+![Power BI Dashboard Page 1](powerbi-page-1.png)
 
 ### Dashboard Page 2
 
-![Power BI Dashboard Page 2](screenshot(30).png)
+![Power BI Dashboard Page 2](powerbi-page-2.png)
 
 ## How I Think as an Analyst
 
